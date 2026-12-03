@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-02T17:20:05+00:00",
+  "updated": "2026-12-03T21:25:09+00:00",
   "source": {
     "tqqq": "yahoo",
     "qqq": "yahoo",
     "soxl": "yahoo"
   },
   "tqqq": {
-    "date": "2026-12-02",
-    "close": 52.26
+    "date": "2026-12-03",
+    "close": 53.67
   },
   "qqq_week": {
     "date": "2026-11-27",
     "close": 650.99
   },
-  "order_date": "2026-12-03",
-  "partial": true,
+  "order_date": "2026-12-04",
+  "partial": false,
   "soxl": {
-    "date": "2026-12-02",
-    "close": 42.66
+    "date": "2026-12-03",
+    "close": 47.62
   }
 }
